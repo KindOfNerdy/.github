@@ -2,9 +2,23 @@
 
 Home Assistant tinkerer and self-hoster. I make everyday devices work with
 Home Assistant (coffee machines, smart mugs, air fryers, dishwashers, smart
-scales, TV streaming) and send the support back upstream, so others get it
+scales, TVs) and send the support back upstream, so others get it
 too. Usually that means a PR to the library underneath and a card for the
 dashboard on top. I like simple solutions that just work.
+
+**What I'm working on**
+
+- **Coffee machine** (De'Longhi Eletta Explore): cloud support in [cremalink](https://github.com/lodzen/cremalink-ha) · [cremalink-card](https://github.com/KindOfNerdy/cremalink-card)
+- **Air fryer** (Cosori Turbo Tower Pro): support in Home Assistant's [VeSync integration](https://www.home-assistant.io/integrations/vesync/) and [pyvesync](https://github.com/webdjoe/pyvesync) · [vesync-airfryer-card](https://github.com/KindOfNerdy/vesync-airfryer-card)
+- **Smart mugs** (Ember): [ember-card](https://github.com/KindOfNerdy/ember-card)
+- **Dishwasher** (Bosch/Siemens via hcpy): [hcpy-dishwasher-card](https://github.com/KindOfNerdy/hcpy-dishwasher-card)
+- **Smart scale** (Withings WBS04): support in [YourOwnWeigh](https://github.com/TomAnthony/YourOwnWeigh)
+- **Ambilight TV** (Hue emulation): [emulated-hue](https://github.com/KindOfNerdy/emulated-hue)
+
+Besides Home Assistant I send fixes to self-hosted tools I use, like
+[Linkwarden](https://github.com/linkwarden/linkwarden),
+[BillManager](https://github.com/brdweb/billmanager) and
+[ReleaseWatcher](https://github.com/Rozumek29/ReleaseWatcher).
 
 ![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)
 ![HACS](https://img.shields.io/badge/HACS-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)
