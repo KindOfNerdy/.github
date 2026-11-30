@@ -28,7 +28,9 @@ jobs:
         run: |
           stars=$(gh api --paginate "users/${{ github.repository_owner }}/repos?type=owner&per_page=100" --jq '.[] | select(.fork | not) | .stargazers_count' | awk '{s+=$1} END {print s+0}')
           echo "Stars: $stars (shown from $SHOW_STARS_FROM)"
-          if [ "$stars" -ge "$SHOW_STARS_FROM" ]; then echo "HIDE=" >> "$GITHUB_ENV"; else echo "HIDE=stars" >> "$GITHUB_ENV"; fi
+          # Total PRs stay hidden: next to "PRs merged" it reads like a rejection rate, though most
+          # unmerged ones are open, landed through a maintainer's own PR or were superseded.
+          if [ "$stars" -ge "$SHOW_STARS_FROM" ]; then echo "HIDE=prs" >> "$GITHUB_ENV"; else echo "HIDE=stars,prs" >> "$GITHUB_ENV"; fi
 
       - name: Stats card (dark)
         uses: stats-organization/github-readme-stats-action@v2
