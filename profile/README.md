@@ -16,6 +16,7 @@ dashboard on top. I like simple solutions that just work.
 - **Ambilight TV** (Hue emulation): [emulated-hue](https://github.com/KindOfNerdy/emulated-hue)
 
 All four cards are in the HACS default store, just search for them.
+If they save you time, a ⭐ on GitHub or a [coffee on Ko-fi](https://ko-fi.com/kindofnerdy) ☕ is always appreciated.
 
 Besides Home Assistant I send fixes to self-hosted tools I use, like
 [Linkwarden](https://github.com/linkwarden/linkwarden),
@@ -37,5 +38,3 @@ Besides Home Assistant I send fixes to self-hosted tools I use, like
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KindOfNerdy/.github/main/profile/stats-dark.svg">
   <img alt="KindOfNerdy's GitHub stats" src="https://raw.githubusercontent.com/KindOfNerdy/.github/main/profile/stats-light.svg">
 </picture>
-
-☕ [Ko-fi](https://ko-fi.com/kindofnerdy)
