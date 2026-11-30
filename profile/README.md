@@ -15,6 +15,8 @@ dashboard on top. I like simple solutions that just work.
 - **Smart scale** (Withings WBS04): support in [YourOwnWeigh](https://github.com/TomAnthony/YourOwnWeigh)
 - **Ambilight TV** (Hue emulation): [emulated-hue](https://github.com/KindOfNerdy/emulated-hue)
 
+All four cards are in the HACS default store, just search for them.
+
 Besides Home Assistant I send fixes to self-hosted tools I use, like
 [Linkwarden](https://github.com/linkwarden/linkwarden),
 [BillManager](https://github.com/brdweb/billmanager) and
