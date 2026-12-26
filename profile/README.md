@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/KindOfNerdy/.github/main/profile/banner.svg" alt="Coffee mug, fan, dishwasher and other devices connected to a smart home" width="100%">
+<img src="https://raw.githubusercontent.com/KindOfNerdy/.github/main/profile/banner.svg" alt="KindOfNerdy turns household devices into a connected, automated smart home" width="100%">
 
 ### Hi, I'm KindOfNerdy 👋
 
