@@ -25,6 +25,10 @@ Besides Home Assistant I send fixes to self-hosted tools I use, like
 [BillManager](https://github.com/brdweb/billmanager) and
 [ReleaseWatcher](https://github.com/Rozumek29/ReleaseWatcher).
 
+My spare computing power goes to Folding@home. Feel free to join the team:
+
+[![Folding@home team: Schaffe, schaffe, Moleküle baue](https://img.shields.io/badge/Folding%40home-Schaffe%2C_schaffe%2C_Molek%C3%BCle_baue-56a118?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDQgNCAxMXY5aDE2di05eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjQiIHI9IjMuNiIvPjxjaXJjbGUgY3g9IjQiIGN5PSIxMSIgcj0iMyIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMTEiIHI9IjMiLz48Y2lyY2xlIGN4PSI0IiBjeT0iMjAiIHI9IjMiLz48Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIzIi8%2BPC9zdmc%2B)](https://stats.foldingathome.org/team/1068784)
+
 ![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)
 ![HACS](https://img.shields.io/badge/HACS-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)
 ![ESPHome](https://img.shields.io/badge/ESPHome-000000?style=for-the-badge&logo=esphome&logoColor=white)
