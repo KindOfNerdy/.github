@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/KindOfNerdy/.github/main/profile/banner.svg" alt="Coffee mug, fan, dishwasher and other devices connected to a smart home" width="100%">
+
 ### Hi, I'm KindOfNerdy 👋
 
 Home Assistant tinkerer and self-hoster. I make everyday devices work with
