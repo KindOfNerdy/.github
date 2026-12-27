@@ -10,14 +10,15 @@ dashboard on top. I like simple solutions that just work.
 
 **What I'm working on**
 
+- **Smart scales** (Withings): co-maintainer of [YourOwnWeigh](https://github.com/yourownweigh/YourOwnWeigh), self-hosted sync, no cloud, no subscription
 - **Coffee machine** (De'Longhi Eletta Explore): cloud support in [cremalink](https://github.com/lodzen/cremalink-ha) · [cremalink-card](https://github.com/KindOfNerdy/cremalink-card)
 - **Air fryer** (Cosori Turbo Tower Pro): support in Home Assistant's [VeSync integration](https://www.home-assistant.io/integrations/vesync/) and [pyvesync](https://github.com/webdjoe/pyvesync) · [vesync-airfryer-card](https://github.com/KindOfNerdy/vesync-airfryer-card)
 - **Smart mugs** (Ember): [ember-card](https://github.com/KindOfNerdy/ember-card)
 - **Dishwasher** (Bosch/Siemens via hcpy): [hcpy-dishwasher-card](https://github.com/KindOfNerdy/hcpy-dishwasher-card)
-- **Smart scale** (Withings WBS04): support in [YourOwnWeigh](https://github.com/TomAnthony/YourOwnWeigh)
+- **Fans and humidifiers** (Dreo): [dreo-card](https://github.com/KindOfNerdy/dreo-card)
 - **Ambilight TV** (Hue emulation): [emulated-hue](https://github.com/KindOfNerdy/emulated-hue)
 
-All four cards are in the HACS default store, just search for them.
+Cards and integrations can usually be found in the Home Assistant Marketplace.
 If they save you time, a ⭐ on GitHub or a [coffee on Ko-fi](https://ko-fi.com/kindofnerdy) ☕ is always appreciated.
 
 Besides Home Assistant I send fixes to self-hosted tools I use, like
