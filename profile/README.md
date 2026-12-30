@@ -10,9 +10,9 @@ dashboard on top. I like simple solutions that just work.
 
 **What I'm working on**
 
-- **Smart scales** (Withings): co-maintainer of [YourOwnWeigh](https://github.com/yourownweigh/YourOwnWeigh), self-hosted sync, no cloud, no subscription
+- **Smart scales** (Withings): co-owner of [YourOwnWeigh](https://github.com/yourownweigh/YourOwnWeigh), self-hosted sync, no cloud, no subscription
 - **Coffee machine** (De'Longhi Eletta Explore): cloud support in [cremalink](https://github.com/lodzen/cremalink-ha) · [cremalink-card](https://github.com/KindOfNerdy/cremalink-card)
-- **Air fryer** (Cosori Turbo Tower Pro): support in Home Assistant's [VeSync integration](https://www.home-assistant.io/integrations/vesync/) and [pyvesync](https://github.com/webdjoe/pyvesync) · [vesync-airfryer-card](https://github.com/KindOfNerdy/vesync-airfryer-card)
+- **Air fryer** (Cosori Turbo Tower Pro): code owner of Home Assistant's [VeSync integration](https://github.com/home-assistant/core/tree/dev/homeassistant/components/vesync) ([docs](https://www.home-assistant.io/integrations/vesync/)), contributor to [pyvesync](https://github.com/webdjoe/pyvesync) · [vesync-airfryer-card](https://github.com/KindOfNerdy/vesync-airfryer-card)
 - **Smart mugs** (Ember): [ember-card](https://github.com/KindOfNerdy/ember-card)
 - **Dishwasher** (Bosch/Siemens via hcpy): [hcpy-dishwasher-card](https://github.com/KindOfNerdy/hcpy-dishwasher-card)
 - **Fans and humidifiers** (Dreo): [dreo-card](https://github.com/KindOfNerdy/dreo-card)
