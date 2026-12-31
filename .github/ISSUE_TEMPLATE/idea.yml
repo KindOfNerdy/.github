@@ -1,0 +1,16 @@
+name: Idea
+description: Something you would like to see
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do
+      description: Tell me what you want to do, not only which button is missing.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: The model, if the idea is about a certain one.
