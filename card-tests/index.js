@@ -43,7 +43,8 @@ class Card {
     expect(await this.page.evaluate(() => bench.outside()), `sticks out at ${width} px`).toEqual([]);
   }
 
-  // What Home Assistant answers from now on: { error: "…" } for failing actions, { ws: { type: result } }.
+  // What Home Assistant answers from now on: { error: "…" } for failing actions,
+  // { ws: { type: result }, api: { path: result } } for what it reads.
   answer(next) {
     return this.page.evaluate((a) => void bench.answer(a), next);
   }
@@ -99,9 +100,10 @@ class Card {
   }
 }
 
-// The card is the only *.js in its folder.
+// The card is CARD_FILE or else the only *.js in the folder.
 function findCard() {
   const dir = process.env.CARD_DIR || process.cwd();
+  if (process.env.CARD_FILE) return path.join(dir, process.env.CARD_FILE);
   const files = fs.readdirSync(dir).filter((f) => f.endsWith(".js"));
   if (files.length !== 1) throw new Error(`Expected one *.js in ${dir}, found: ${files.join(", ") || "none"}`);
   return path.join(dir, files[0]);

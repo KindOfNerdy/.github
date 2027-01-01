@@ -37,7 +37,7 @@ test("power button switches the fan on", async ({ card }) => {
 
 Every card also gets the tests in `common/`: each language has all the texts of `TEXT.en` with the same placeholders, and the code asks for no text that does not exist.
 
-`card.answer({ error: "…" })` lets actions fail, `card.events()` lists events such as `hass-more-info`. `page.clock` from Playwright skips waiting times.
+`card.answer({ error: "…" })` lets actions fail, `{ ws: { type: result } }` and `{ api: { path: result } }` answer `callWS` and `callApi`, `card.events()` lists events such as `hass-more-info`. `page.clock` from Playwright skips waiting times.
 
 In the repository of the card, `.github/workflows/tests.yml`:
 
@@ -53,3 +53,5 @@ jobs:
   tests:
     uses: KindOfNerdy/.github/.github/workflows/card-tests.yml@main
 ```
+
+If the card is somewhere else in the repository, e.g. inside an integration, name it: `with: { card-file: custom_components/demo/frontend/demo-card.js }` in the workflow, `CARD_FILE=…` in front of `run.sh`. The tests stay in `tests/`.

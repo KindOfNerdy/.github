@@ -65,6 +65,10 @@
           if (answer.ws && msg.type in answer.ws) return answer.ws[msg.type];
           throw new Error(`no answer for ${msg.type}`);
         },
+        callApi: async (method, path) => {
+          if (answer.api && path in answer.api) return answer.api[path];
+          throw new Error(`no answer for ${path}`);
+        },
         callService: async (domain, service, data) => {
           calls.push({ service: `${domain}.${service}`, data });
           if (answer.error) throw new Error(answer.error);
@@ -72,6 +76,7 @@
         ...rest,
         states: Object.fromEntries(Object.entries(states).map(([id, value]) => [id, entity(id, value)])),
       };
+      card?.remove();
       card = document.createElement(type);
       card.setConfig({ type: `custom:${type}`, ...config });
       card.hass = hass;

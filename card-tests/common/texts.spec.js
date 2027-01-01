@@ -6,8 +6,8 @@ const placeholders = (text) => (String(text).match(/\{\w+\}/g) || []).sort();
 
 test("every language has every text", async ({ page }) => {
   const code = fs.readFileSync(findCard(), "utf8");
-  await page.addScriptTag({ content: code });
-  const { en, ...others } = await page.evaluate("TEXT");
+  await page.addScriptTag({ content: `${code}\nwindow.TEXT = TEXT;`, type: "module" });
+  const { en, ...others } = await (await page.waitForFunction(() => window.TEXT, null, { timeout: 5000 })).jsonValue();
   const keys = Object.keys(en).sort();
   for (const [language, texts] of Object.entries(others)) {
     expect(Object.keys(texts).sort(), language).toEqual(keys);
