@@ -1,0 +1,9 @@
+{
+  "name": "card-tests",
+  "private": true,
+  "description": "Shared browser test bench for the Home Assistant cards of KindOfNerdy",
+  "main": "index.js",
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

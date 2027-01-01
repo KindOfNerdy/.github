@@ -1,0 +1,37 @@
+name: Card tests
+
+# Browser tests for a card, called from the repository of the card:
+#   jobs:
+#     tests:
+#       uses: KindOfNerdy/.github/.github/workflows/card-tests.yml@main
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    name: Browser
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BROWSERS: chromium webkit
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: card
+      - uses: actions/checkout@v7
+        with:
+          repository: KindOfNerdy/.github
+          path: bench
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install the browsers
+        working-directory: bench/card-tests
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps --only-shell $BROWSERS
+      - name: Run the tests
+        run: bench/card-tests/run.sh card
